@@ -10,4 +10,13 @@ DB_USER=The postgres database user
 DB_PASSWORD=The postgres database password
 
 DB_NAME=The postgres database name
+
+# mail
+MAIL_HOST=smtp.example.com
+
+MAIL_USER=user@example.com
+
+MAIL_PASSWORD=topsecret
+
+MAIL_FROM=noreply@example.com
 ```
